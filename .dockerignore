@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.docker.example
+**/target
+.git
+.idea
+config/application-local.yml
+logs
